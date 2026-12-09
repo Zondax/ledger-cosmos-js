@@ -1,4 +1,7 @@
 allowBuilds:
+  # Comes in with jest 30.5; pnpm stops the install until it is listed. Its install script only
+  # builds from source on request, and the prebuilt binary is used otherwise.
+  '@parcel/watcher': false
   # Its package.json declares a `prepare` script, which pnpm asks about; a registry tarball
   # never runs one, and it is no longer consumed from a git ref, so nothing needs building.
   '@zondax/ledger-js': false
