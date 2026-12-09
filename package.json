@@ -51,7 +51,7 @@
     "@types/node": "^24.3.0",
     "@typescript-eslint/eslint-plugin": "^8.40.0",
     "@typescript-eslint/parser": "^8.40.0",
-    "bip32": "5.0.0-rc.0",
+    "bip32": "5.0.1",
     "bip39": "3.1.0",
     "eslint": "^9.33.0",
     "eslint-config-prettier": "^10.1.8",
