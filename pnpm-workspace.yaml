@@ -9,6 +9,17 @@ allowBuilds:
   unrs-resolver: false
   usb: false
 
+# Patched versions of packages that upstream still pins to a release with a
+# known advisory. They only apply to installs in this repo, not to projects
+# that depend on this package.
+overrides:
+  # @microsoft/tsdoc-config 0.17.1 (eslint-plugin-tsdoc 0.4.0) pins ajv ~8.12.0
+  'ajv@>=8.0.0 <8.18.0': ^8.18.0
+  # jest 30 still asks for glob 10 and 13; the fix is in glob 14
+  'glob@<14.0.6': ^14.0.6
+  # test-exclude (jest) asks for minimatch 10; the fix is in minimatch 11
+  'minimatch@>=9.0.0 <11.0.8': ^11.0.8
+
 # First-party: pnpm 11's default 24h gate would fail CI until the tarball ages.
 minimumReleaseAgeExclude:
   - '@zondax/ledger-js'
